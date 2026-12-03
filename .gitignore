@@ -1,0 +1,12 @@
+__pycache__/
+aicup2026_go_training_v1.1/
+aicup2026_player_identification_v2_tests_20261108_fix_readme/
+aicup2026_player_identification_tests_20261030/
+cache/
+external/
+logs/
+submissions/
+models/*
+!models/b1_best.pt
+!models/x1_best.pt
+!models/x2_best.pt
